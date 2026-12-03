@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student portfolio - AI and Data Science developer">
+    <title>My Portfolio | AI & Data Science</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">P</span>
+            <span>YourName<span class="purple">.</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link contact-nav">Contact ↗</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero section">
+
+            <div class="hero-content reveal">
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Available for opportunities
+                </div>
+
+                <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+                <h1>
+                    Hi, I'm <span class="gradient-text">Your Name.</span>
+                    <br>
+                    I build ideas into
+                    <span class="gradient-text">reality.</span>
+                </h1>
+
+                <h2>AI & Data Science Student</h2>
+
+                <p class="hero-description">
+                    I'm a passionate technology student interested in
+                    programming, artificial intelligence and data science.
+                    I enjoy creating meaningful digital experiences and
+                    solving real-world problems through technology.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="assets/resume.pdf" download class="btn btn-primary">
+                        Download Resume <span>↓</span>
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me <span>↗</span>
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/" target="_blank">GitHub ↗</a>
+                    <a href="https://linkedin.com/" target="_blank">LinkedIn ↗</a>
+                    <a href="https://instagram.com/" target="_blank">Instagram ↗</a>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="profile-card">
+                    <div class="profile-top">
+                        <span></span><span></span><span></span>
+                        <p>MY PROFILE</p>
+                    </div>
+
+                    <div class="profile-image">
+                        <img src="assets/profile.jpg"
+                             alt="My profile photo"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                        <div class="profile-placeholder">
+                            <span>👨‍💻</span>
+                            <p>YOUR PHOTO</p>
+                        </div>
+                    </div>
+
+                    <div class="profile-info">
+                        <h3>Your Name</h3>
+                        <p>AI & Data Science Student</p>
+                        <div class="profile-tags">
+                            <span>Creative</span>
+                            <span>Developer</span>
+                            <span>Learner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="floating-badge badge-one">✦ AI Enthusiast</div>
+                <div class="floating-badge badge-two">⌘ Developer</div>
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About <span class="gradient-text">Me</span></h2>
+                <p>A little introduction about who I am.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="glass-card about-main reveal">
+                    <div class="card-icon">✦</div>
+                    <h3>Who Am I?</h3>
+
+                    <p>
+                        I am a B.Tech student specializing in Artificial
+                        Intelligence and Data Science. I have a strong
+                        interest in technology, programming and innovation.
+                    </p>
+
+                    <p>
+                        I enjoy learning new programming languages,
+                        developing websites and exploring how AI can
+                        solve everyday problems.
+                    </p>
+
+                    <p>
+                        My goal is to become a skilled developer and
+                        contribute to impactful technology projects.
+                    </p>
+                </div>
+
+                <div class="about-side">
+
+                    <div class="glass-card info-card reveal">
+                        <div class="card-icon">🎓</div>
+                        <div>
+                            <p class="small-label">EDUCATION</p>
+                            <h3>B.Tech – AI & Data Science</h3>
+                            <p>JECRC University, Jaipur</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card info-card reveal">
+                        <div class="card-icon">💡</div>
+                        <div>
+                            <p class="small-label">INTERESTS</p>
+                            <h3>Technology & Innovation</h3>
+                            <p>AI, Web Development, Programming</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card info-card reveal">
+                        <div class="card-icon">🎯</div>
+                        <div>
+                            <p class="small-label">CAREER GOAL</p>
+                            <h3>Future Software Developer</h3>
+                            <p>Building useful and creative solutions</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My <span class="gradient-text">Skills</span></h2>
+                <p>Technologies and tools I am learning and working with.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card glass-card reveal">
+                    <div class="skill-icon html-icon">5</div>
+                    <h3>HTML</h3>
+                    <p>Web Structure</p>
+                    <div class="skill-line"><span style="width:85%"></span></div>
+                </div>
+
+                <div class="skill-card glass-card reveal">
+                    <div class="skill-icon css-icon">3</div>
+                    <h3>CSS</h3>
+                    <p>Web Designing</p>
+                    <div class="skill-line"><span style="width:80%"></span></div>
+                </div>
+
+                <div class="skill-card glass-card reveal">
+                    <div class="skill-icon js-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>Web Interactions</p>
+                    <div class="skill-line"><span style="width:65%"></span></div>
+                </div>
+
+                <div class="skill-card glass-card reveal">
+                    <div class="skill-icon python-icon">Py</div>
+                    <h3>Python</h3>
+                    <p>Programming</p>
+                    <div class="skill-line"><span style="width:75%"></span></div>
+                </div>
+
+                <div class="skill-card glass-card reveal">
+                    <div class="skill-icon cpp-icon">C++</div>
+                    <h3>C++</h3>
+                    <p>Problem Solving</p>
+                    <div class="skill-line"><span style="width:60%"></span></div>
+                </div>
+
+                <div class="skill-card glass-card reveal">
+                    <div class="skill-icon ai-icon">AI</div>
+                    <h3>AI & Data Science</h3>
+                    <p>Data & Intelligence</p>
+                    <div class="skill-line"><span style="width:55%"></span></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY RECENT WORK</p>
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <p>Some projects that demonstrate my interests and skills.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-visual visual-one">
+                        <span>01</span>
+                        <div class="project-symbol">⌘</div>
+                        <p>WEB DEVELOPMENT</p>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-type">WEB APPLICATION</span>
+                        <h3>Smart College Help Desk</h3>
+                        <p>
+                            A college assistance platform designed to help
+                            students access important college information
+                            and services through a simple interface.
+                        </p>
+
+                        <div class="tech-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="https://github.com/" target="_blank"
+                           class="project-link">View Project ↗</a>
+                    </div>
+                </article>
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-visual visual-two">
+                        <span>02</span>
+                        <div class="project-symbol">▥</div>
+                        <p>DATA ANALYSIS</p>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-type">DATA PROJECT</span>
+                        <h3>Student Data Analysis</h3>
+                        <p>
+                            A sample data analysis project focused on
+                            organizing student records, analyzing
+                            performance and presenting useful insights.
+                        </p>
+
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>NumPy</span>
+                            <span>Pandas</span>
+                        </div>
+
+                        <a href="https://github.com/" target="_blank"
+                           class="project-link">View Project ↗</a>
+                    </div>
+                </article>
+
+                <article class="project-card glass-card reveal">
+                    <div class="project-visual visual-three">
+                        <span>03</span>
+                        <div class="project-symbol">✧</div>
+                        <p>PERSONAL WEBSITE</p>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-type">FRONTEND PROJECT</span>
+                        <h3>Personal Portfolio</h3>
+                        <p>
+                            A modern and responsive portfolio website
+                            showcasing personal information, technical
+                            skills, projects and contact details.
+                        </p>
+
+                        <div class="tech-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="https://github.com/" target="_blank"
+                           class="project-link">View Project ↗</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Get In <span class="gradient-text">Touch</span></h2>
+                <p>Have an idea or opportunity? Let's talk.</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-info glass-card reveal">
+                    <h3>Let's work together.</h3>
+                    <p>
+                        I am always interested in learning, collaborating
+                        and exploring new opportunities.
+                    </p>
+
+                    <div class="contact-detail">
+                        <span>✉</span>
+                        <div>
+                            <small>EMAIL</small>
+                            <p>yourmail@example.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>📍</span>
+                        <div>
+                            <small>LOCATION</small>
+                            <p>Jaipur, Rajasthan, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://github.com/" target="_blank">GitHub ↗</a>
+                        <a href="https://linkedin.com/" target="_blank">LinkedIn ↗</a>
+                        <a href="https://instagram.com/" target="_blank">Instagram ↗</a>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="contact-form glass-card reveal">
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name"
+                           placeholder="Enter your name" required>
+
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email"
+                           placeholder="Enter your email" required>
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                              placeholder="Write your message here..."
+                              required></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message <span>↗</span>
+                    </button>
+
+                    <p id="formStatus" aria-live="polite"></p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#home" class="footer-logo">YourName<span class="purple">.</span></a>
+
+        <p>Designed & Built with ❤️ by Your Name</p>
+
+        <p class="copyright">
+            © <span id="year"></span> All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
